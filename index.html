@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>PbS 多晶薄膜实验流程 SOP</title>
+    <style>
+        /* 科技风暗色主题 CSS */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d1117; /* 深色背景 */
+            color: #c9d1d9; /* 浅灰文字，保护视力 */
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #161b22;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.1); /* 微微的青蓝色发光边缘 */
+            border-left: 4px solid #00f0ff;
+        }
+        h1, h2 {
+            color: #00f0ff; /* 科技感青蓝色标题 */
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
+        .step-box {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #21262d;
+            border-radius: 5px;
+        }
+        /* 图片和视频的样式 */
+        img, video {
+            max-width: 100%;
+            border-radius: 5px;
+            margin-top: 10px;
+            border: 1px solid #30363d;
+        }
+        /* 动画效果演示（例如呼吸灯提示） */
+        .animated-icon {
+            color: #ff7b72;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        /* 注意事项的醒目样式 */
+        .warning-box {
+            background-color: rgba(255, 123, 114, 0.1);
+            border-left: 4px solid #ff7b72;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .warning-box h3 {
+            color: #ff7b72;
+            margin-top: 0;
+        }
+        /* 链接样式 */
+        a.lab-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #00f0ff;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        a.lab-link:hover {
+            background-color: #58a6ff;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🔬 2.5 μm PbS 多晶薄膜同质结探测器 - 制备 SOP</h1>
+    <p>本标准操作程序涵盖了从化学水浴沉积 (CBD) 生长、锑 (Sb) 掺杂到激光刻蚀的完整工艺流程。</p>
+
+    <div class="step-box">
+        <h2>1. 溶液配制与 CBD 生长</h2>
+        <p>将基底放入反应釜中，注意温度控制。下方是器件结构示意图：</p>
+        <img src="1.jpg" alt="器件结构示意图（请将图片放在HTML同目录下）">
+    </div>
+
+    <div class="step-box">
+        <h2>2. 激光刻蚀工艺演示</h2>
+        <p>通过激光刻蚀定义器件有效区域。请参考下方操作视频：</p>
+        <video controls>
+            <source src="1.mp4" type="video/mp4">
+            您的浏览器不支持播放视频，请升级浏览器。
+        </video>
+    </div>
+
+    <div class="warning-box">
+        <h3><span class="animated-icon">⚠️</span> 关键工艺注意事项</h3>
+        <ul>
+            <li><strong>pH 值控制：</strong> 在 CBD 过程中，调节溶液的 pH 值顺序必须严格按照 <b>12.9 → 12.6 → 12.0</b> 的梯度进行，切勿倒置。</li>
+            <li><strong>材料特性：</strong> 本工艺针对体相多晶薄膜，而非胶体量子点体系，务必注意前驱体浓度的差异。</li>
+        </ul>
+    </div>
+
+    <a href="http://tfsc.wnlo.hust.edu.cn/index.htm/" class="lab-link" target="_blank">🌐 访问光电/集成电路学院课题组主页</a>
+</div>
+
+</body>
+</html>
